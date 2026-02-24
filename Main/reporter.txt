@@ -1,0 +1,5 @@
+[REPORTER]: Report for file <employee.txt>
+Number	Name	Hours	Salary
+100	Alex	25	112.5
+101	Max	30	135
+102	Nikita	20	90
